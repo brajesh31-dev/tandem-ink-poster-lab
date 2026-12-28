@@ -1,0 +1,2 @@
+# Support
+Report exact revision, route/browser/viewport, palette and opacity for A/B, stack order, legend state and expected/observed visible region RGB/hex. Exact compositor pixels may differ slightly due to quantization; distinguish model receipt from actual display. Check versioned asset URLs after normal HTML revalidation. No print calibration, real customer request or external data. Local pass is not public deployment.
