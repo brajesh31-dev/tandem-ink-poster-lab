@@ -1,0 +1,2 @@
+# SEO
+Base URL drives generated internal paths, unique title/description, exact canonical, Open Graph and sitemap. Nine canonical routes and custom404 noindex without canonical; robots points to sitemap. Original poster images/text remain statically readable. Metadata accurately states fictional poster collection and digital screen-color proof without actual events, festivals, artists, products, clients, prices, printing or claims.
