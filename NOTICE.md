@@ -1,0 +1,2 @@
+# Provenance
+Tandem Ink Poster Lab is entirely original fictional prose, source and geometric posters. The official public [afterprint Framer listing](https://www.framer.com/marketplace/templates/afterprint/) informed broad poster-first editorial hierarchy and index only. No template, layout, source, art, branding or text copied or acquired. All screen-color examples are invented; no actual client/event, printing/CMYK/material, engineering, color calibration or accessibility conformance claim. No license granted in this draft.
