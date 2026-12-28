@@ -1,0 +1,2 @@
+# Contributing
+Propose a substantive original poster-design or screen-compositing correction with exact expected behavior. Preserve provenance, fictional scope, exact RGB arithmetic and final-only rounding, independent layer order/opacity, visible region receipts and content-derived URLs. Regenerate site and run static/model/actual app synthetic/HTTP and existing Chrome fixtures. No copied poster or Framer material, real event/client data, print/material claims, external service or fake verification.
